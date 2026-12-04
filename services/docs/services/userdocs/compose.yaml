@@ -1,6 +1,6 @@
 services:
   userdocs:
-    image: alpine:3.24.4
+    image: alpine:3.25.0
     working_dir: ${WORKDIR}
     extends:
       file: ${PWD}/services/compose.dev.yaml
